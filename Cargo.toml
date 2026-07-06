@@ -1,0 +1,16 @@
+[package]
+name = "wei-fmt"
+version = "0.1.0"
+edition = "2021"
+authors = ["Janneke Mulder"]
+license = "MIT"
+
+[lib]
+name = "weifmt"
+path = "src/lib.rs"
+
+[[bin]]
+name = "weifmt"
+path = "src/main.rs"
+
+[dependencies]
